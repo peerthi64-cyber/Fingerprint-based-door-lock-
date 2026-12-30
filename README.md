@@ -57,3 +57,5 @@ The system uses fingerprint authentication logic to control door access. A servo
 8. Project Status
 
 Arduino code uploaded to GitHub.
+##circuit diagram
+![circuit diagram](circuit.png)
