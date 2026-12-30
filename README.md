@@ -97,3 +97,13 @@ Software Requirements
 - Arduino C/C++ programming language
 - GitHub for source code storage
 - Wokwi for circuit simulation
+
+Future Enhancements
+
+- Integration of a real fingerprint sensor.
+- Mobile application connectivity.
+- Wi-Fi-based remote monitoring.
+- Improved authentication security.
+- Real-time access notifications.
+- Data storage for access records.
+
