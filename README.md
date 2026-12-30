@@ -1,2 +1,59 @@
-# Fingerprint-based-door-lock-
+Fingerprint-Based Smart Door Lock System
+
 Intermediate Level Smart Fingerprint Door Lock System
+
+1. Project Description
+
+This project is an Arduino-based smart door lock system designed to improve home security.
+
+The system uses fingerprint authentication logic to control door access. A servo motor operates the door lock, while an LCD displays the system status.
+
+2. Components Used
+
+- Arduino UNO
+- 16x2 LCD Display
+- Servo Motor
+- Push Buttons
+- Red LED
+- Green LED
+- Buzzer
+- Resistors
+- Jumper Wires
+
+3. Working Principle
+
+1. The system starts and displays "System Ready" on the LCD.
+2. The user presses the authentication button.
+3. The system checks the input.
+4. If access is granted, the servo motor unlocks the door.
+5. The green LED indicates successful access.
+6. If access is denied, the red LED and buzzer indicate an alert.
+7. The registration button activates the administrator registration function.
+
+4. Software Used
+
+- Arduino IDE
+- Wokwi Simulator
+- GitHub
+
+5. Programming Language
+
+- Embedded C / Arduino C++
+
+6. Applications
+
+- Smart Home Security
+- Office Door Access
+- Restricted Area Security
+- Electronic Door Lock Systems
+
+7. Future Improvements
+
+- Integration of an actual fingerprint sensor.
+- Mobile application control.
+- Wi-Fi-based remote monitoring.
+- Improved security authentication.
+
+8. Project Status
+
+Arduino code uploaded to GitHub.
