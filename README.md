@@ -78,3 +78,15 @@ Working Principle
 4. If access is granted, the green LED turns ON and the servo motor unlocks the door.
 5. If access is denied, the red LED turns ON and the buzzer gives an alert.
 6. The LCD displays the system status.
+
+Project Output
+
+- Access Granted: Green LED turns ON.
+- Access Denied: Red LED turns ON.
+- Servo motor controls the door lock.
+- LCD displays the access status.
+- Buzzer provides an alert for denied access.
+
+Note
+
+This prototype uses push buttons to simulate fingerprint authentication. Integration of an actual fingerprint sensor is planned as a future improvement.
