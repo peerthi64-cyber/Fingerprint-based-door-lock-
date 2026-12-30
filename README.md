@@ -69,3 +69,12 @@ Arduino code uploaded to GitHub.
 - Green LED for access granted
 - Buzzer alert system
 - Servo motor control
+
+Working Principle
+
+1. The system starts when the Arduino UNO is powered ON.
+2. The user presses the input button to simulate fingerprint verification.
+3. The Arduino checks the input.
+4. If access is granted, the green LED turns ON and the servo motor unlocks the door.
+5. If access is denied, the red LED turns ON and the buzzer gives an alert.
+6. The LCD displays the system status.
