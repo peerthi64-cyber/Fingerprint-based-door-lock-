@@ -59,3 +59,13 @@ The system uses fingerprint authentication logic to control door access. A servo
 Arduino code uploaded to GitHub.
 ##circuit diagram
 ![circuit diagram](circuit.png)
+
+## Features
+
+- Fingerprint-based door access
+- Automatic door locking and unlocking
+- LCD display for status
+- Red LED for access denied
+- Green LED for access granted
+- Buzzer alert system
+- Servo motor control
