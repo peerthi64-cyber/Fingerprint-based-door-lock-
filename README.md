@@ -120,6 +120,4 @@ Programming Language: Arduino C++
 Project Domain: Embedded Systems and IoT
 
 Project Type: Hardware and Software Simulation
-
-
 Intern ID:CIS1693
