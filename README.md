@@ -107,3 +107,16 @@ Future Enhancements
 - Real-time access notifications.
 - Data storage for access records.
 
+Project Information
+
+Project Name: Fingerprint-Based Smart Door Lock System
+
+Platform: Arduino UNO
+
+Simulation: Wokwi
+
+Programming Language: Arduino C++
+
+Project Domain: Embedded Systems and IoT
+
+Project Type: Hardware and Software Simulation
