@@ -90,3 +90,10 @@ Project Output
 Note
 
 This prototype uses push buttons to simulate fingerprint authentication. Integration of an actual fingerprint sensor is planned as a future improvement.
+
+Software Requirements
+
+- Arduino IDE
+- Arduino C/C++ programming language
+- GitHub for source code storage
+- Wokwi for circuit simulation
